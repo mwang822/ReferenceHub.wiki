@@ -49,6 +49,6 @@
 ## Hardware
 
 ## Misc
-*[Offensive hacking/Pentesting tools](https://tryhackme.com)
-*[Controls theory, unsorted content-branches off physics](https://github.com/mwang822/ReferenceHub/tree/master/Controls_theory)
+* [Offensive hacking/Pentesting tools](https://tryhackme.com)
+* [Controls theory, unsorted content-branches off physics](https://github.com/mwang822/ReferenceHub/tree/master/Controls_theory)
 
