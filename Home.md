@@ -24,6 +24,18 @@
 * [Cheat Sheet](https://github.com/mwang822/ReferenceHub/blob/master/Github/githubcheatsheet.png)
 
 ## Python
+* ### **Python Basic Cheatsheets**
+  * [intro](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/intro.pdf)
+  * [classes](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/classes.pdf)
+    * #### Data Types
+      * [lists](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/lists.pdf)
+      * [dictionary](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/dictionaries.pdf)
+      * [tuple](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/tuple.png)
+  * [conditionals-if,then](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/if_while.pdf)
+  * [functions/methods](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/functions.pdf)
+  * [debugging/testing](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/debug_testing.pdf)
+  * [Handling Files and Exceptions](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/files_exceptions.pdf)
+* [Unsorted Datascience Content](https://github.com/mwang822/ReferenceHub/tree/master/python/pythonDataScience) 
 
 ## Go
 
