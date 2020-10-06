@@ -31,6 +31,7 @@
       * [lists](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/lists.pdf)
       * [dictionary](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/dictionaries.pdf)
       * [tuple](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/tuple.png)
+
   * [conditionals-if,then](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/if_while.pdf)
   * [functions/methods](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/functions.pdf)
   * [debugging/testing](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/debug_testing.pdf)
