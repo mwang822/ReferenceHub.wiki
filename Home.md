@@ -9,19 +9,19 @@
 
 3.[**Golang**](#Go)  
 
-4.[Javascript](#Javascript)  
+4.[**Javascript**](#Javascript)  
 
-5.[Shell](#Shell)  
+5.[**Shell**](#Shell)  
 
-6.[Music](#Music)  
+6.[**Music**](#Music)  
 
-7.[Hardware](#Hardware)  
+7.[**Hardware**](#Hardware)  
 
-8.**[Misc]**(#Misc)  
+8.[**Misc**](#Misc)  
 
 
 ## Github
-* [Cheat Sheet]("https://github.com/mwang822/ReferenceHub/blob/master/Github/githubcheatsheet.png")
+* [Cheat Sheet](https://github.com/mwang822/ReferenceHub/blob/master/Github/githubcheatsheet.png")
 
 ## Python
 
