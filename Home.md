@@ -21,7 +21,7 @@
 
 
 ## Github
-* [Cheat Sheet](https://github.com/mwang822/ReferenceHub/blob/master/Github/githubcheatsheet.png")
+* [Cheat Sheet](https://github.com/mwang822/ReferenceHub/blob/master/Github/githubcheatsheet.png)
 
 ## Python
 
