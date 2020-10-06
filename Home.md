@@ -1,5 +1,5 @@
 # CONTENT REFERENCES
-
+   [_Great reference point for *most* languages_](https://devhints.io)
 ## TOC
 
 
