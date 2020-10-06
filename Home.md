@@ -43,7 +43,9 @@
 ## Javascript
 
 ## Shell
-
+* [Zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH)
+  * Zsh tools
+    * [Oh-my-zsh overlay](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH)
 ## Music
 * MacOS
   * Audio Routing
