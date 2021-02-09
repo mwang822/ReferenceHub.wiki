@@ -25,6 +25,7 @@
 
 ## Python
 * ### **Python Basic Cheatsheets**
+  * [Rico's Cheatsheets](https://devhints.io)
   * [intro](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/intro.pdf)
   * [classes](https://github.com/mwang822/ReferenceHub/blob/master/python/cheatsheets/classes.pdf)
     * #### Data Types
